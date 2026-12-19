@@ -1,0 +1,4 @@
+2026-12-19T12:25:27.930888+00:00 Arb via python-flint 0.9.0 bits 192
+2026-12-19T12:25:30.200102+00:00 coefficient bounds ready
+{'sum': 2164, 'basic': 8296, 'split': 26160, 'speed': 8288, 'price': 6454, 'retained': 959} maximum depth 33 CacheInfo(hits=79415, misses=4261, maxsize=None, currsize=4261)
+PASS 2026-12-19T12:25:46.252393+00:00

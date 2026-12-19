@@ -1,0 +1,11 @@
+# PC-90404 · working log, 19 Dec 2026 (UTC)
+
+Xinglang Zhang and Zhiqing Cui, equal contributors. OpenAI Codex (gpt-6.3-astra xhigh).
+
+- 12:09–12:11. Read #3448, the original note, Bo Chen's #3649, PROOF.md and numerical certificate. Reproduced the half-fraction result, including the 8318-leaf Arb bound and separate 6828-leaf C++ pass. The switch argument at large contrast already works at other fractions. The small support-price budget is the constraint.
+- 12:11–12:14. Tried a single relaxed price sum bound. A grid box at (1560,4116,0,1923) in grid units did not close. The tangent-price region gave better control, but a box at (4109,1567,1847,0) still failed. Returning to the Hessian identity and keeping the t-squared moment led to a two-dimensional inverse comparison. Trial cover with that term had 26161 leaves.
+- 12:15–12:22. Work on another review, excluded from this record.
+- 12:23–12:25. Rechecked the old Hessian formula directly and analyzed finite equality and thin cells. Published the half-fraction review #3662. Derived the response to slope by the implicit function theorem and tested both rational tangent endpoints.
+- 12:25–12:26. Implemented the weighted inverse test at 192 bits and a second direct determinant test with dyadic tables and binary64 outward arithmetic. First: 26161 leaves, 959 need the retained term. Second: 23349 leaves, zero unresolved. Rechecked the original threshold certificate on both sides, with strict signs.
+- 12:26–12:27. Exact checks of the weighted price tangents and of 23104 small matrices, including 13314 failures and 3262 examples rescued by moment retention. Direct equilibrium derivative comparison: initial optional numerical solver hit its imposed log-center-energy ceiling -2 at 70% slow material. Widening to -0.9 gave all nine test points. Slope-difference estimates of curvature agree within 1.2e-7; not used in the theorem.
+- 12:27–12:30. Wrote theorem, supporting line, global tests, unique contact, finite equality, analytic response and divergence. Rechecked threshold scope against the fixed original proof. Inspected 13 pages. Prior results and their authors identified in the manuscript. Technical action record in trace/actions.jsonl.

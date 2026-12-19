@@ -1,0 +1,2 @@
+cut 9026 price 5672 Hessian 8651 unresolved 0 splits 23348 depth 33 cached 2467 + 1625
+PASS

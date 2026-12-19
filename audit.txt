@@ -1,0 +1,4 @@
+tangent 1 4 minimum endpoint margin 2085164556287/791704055488344
+tangent 4 1 minimum endpoint margin 29684/54088797
+exact rational matrices 23104 rescued 3262 not positive definite 13314
+PASS
